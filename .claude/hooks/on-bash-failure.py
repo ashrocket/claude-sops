@@ -135,6 +135,7 @@ def write_state(error_type, failed_cmd, error_msg):
 
     with open(STATE_FILE, "w") as f:
         json.dump(state, f)
+    os.chmod(STATE_FILE, 0o600)
 
 
 def clear_state():

@@ -75,7 +75,7 @@
     },
     "FILE_NOT_FOUND": {
       "description": "File or directory doesn't exist",
-      "patterns": ["no such file", "not found", "does not exist"],
+      "patterns": ["no such file", "does not exist"],
       "causes": [
         "Typo in path",
         "File not created yet",

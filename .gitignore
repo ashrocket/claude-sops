@@ -17,3 +17,6 @@ __pycache__/
 
 # Test files
 test_*.jsonl
+node_modules/
+.venv/
+venv/

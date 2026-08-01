@@ -247,7 +247,7 @@ def categorize_error(error_msg):
     """Categorize the type of error for pattern matching."""
     error_lower = error_msg.lower()
 
-    if "parse error" in error_lower and "(" in error_lower:
+    if "parse error" in error_lower:
         return "SHELL_PARSE_ERROR"
     if "command not found" in error_lower:
         return "COMMAND_NOT_FOUND"
